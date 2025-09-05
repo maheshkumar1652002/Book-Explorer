@@ -1,0 +1,10 @@
+.books-grid {
+  display: grid;
+  /* 
+   * Create a responsive grid that automatically fits as many cards as possible.
+   * Each card will have a minimum width of 180px and can grow to fill available space.
+   */
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem; /* Provides consistent spacing between cards */
+  padding: 1rem 0; /* Adds some vertical space around the grid */
+}

@@ -1,0 +1,30 @@
+/*
+ * Styles for BookCard component to make it more compact.
+ * These styles can override or complement existing global styles.
+ */
+
+.book-card {
+  /* The original size seems to be around 200px wide. Let's reduce it. */
+  width: 100%; /* Ensure card fills the grid cell */
+  display: flex; /* Use flexbox for better internal alignment */
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* A slightly smaller shadow */
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.book-title {
+  font-size: 0.9rem; /* Reduce title font size */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* Prevent long titles from breaking the layout */
+}
+
+.book-price,
+.book-availability {
+  font-size: 0.85rem; /* Reduce price and availability text font size */
+}
